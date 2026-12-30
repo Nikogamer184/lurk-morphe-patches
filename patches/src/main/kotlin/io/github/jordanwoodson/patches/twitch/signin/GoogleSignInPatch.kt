@@ -26,7 +26,7 @@ private val manifestPatch = googleSignInManifest(TWITCH)
 @Suppress("unused")
 val googleSignInPatch = bytecodePatch(
     name = "Google sign-in",
-    description = "Lets you sign in with Google in the patched app through MicroG RE, if it is installed.",
+    description = "Lets you sign in with Google in the patched app through Morphe MicroG, if it is installed.",
 ) {
     googleSignIn(TWITCH, twitchSettingsPatch, manifestPatch) { askPlayServicesLibrary() }
 }

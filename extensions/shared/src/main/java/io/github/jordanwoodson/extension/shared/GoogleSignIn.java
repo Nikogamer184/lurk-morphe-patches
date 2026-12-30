@@ -24,7 +24,7 @@ import io.github.jordanwoodson.extension.shared.settings.Settings;
 /**
  * "Google sign-in": Google Play services only signs an app in to Google when its package name and signing
  * certificate are the ones its developer registered, which a re-signed app doesn't have. While the switch is on
- * and microG (MicroG RE) is installed, the app's sign-in requests go to microG instead. microG reads the original
+ * and microG (Morphe MicroG) is installed, the app's sign-in requests go to microG instead. microG reads the original
  * package name and certificate from the manifest entries the patch adds. Every other request still goes to Google
  * Play services, and an app that still has its original signature (a root mount install) is left alone.
  */
@@ -33,8 +33,8 @@ public final class GoogleSignIn {
     static final String KEY = "google_sign_in";
 
     private static final String PLAY_SERVICES = "com.google.android.gms";
-    private static final String MICROG = "app.revanced.android.gms";
-    private static final String MICROG_ACCOUNT_TYPE = "app.revanced";
+    private static final String MICROG = "app.morphe.android.gms";
+    private static final String MICROG_ACCOUNT_TYPE = "app.morphe";
     /** The manifest entry with the SHA-1 of the app's original certificate, which microG reads too. */
     private static final String ORIGINAL_CERTIFICATE = MICROG + ".SPOOFED_PACKAGE_SIGNATURE";
 
@@ -47,7 +47,7 @@ public final class GoogleSignIn {
     /** microG may show its permission screen first, so this leaves time to answer it. */
     private static final long TOKEN_TIMEOUT_S = 120;
 
-    static final String NEEDS_MICROG = Strings.later("Google sign-in in a patched app needs MicroG RE");
+    static final String NEEDS_MICROG = Strings.later("Google sign-in in a patched app needs Morphe MicroG");
 
     /** Whether the app was signed again. It can't change while the app runs. */
     private static volatile Boolean resigned;

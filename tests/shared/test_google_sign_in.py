@@ -25,9 +25,9 @@ EXTRA = {
         public Boolean microG; public String original; public byte[] signature={1};
         public ApplicationInfo getApplicationInfo(String name,int flags)throws NameNotFoundException{
           ApplicationInfo info=new ApplicationInfo();
-          if(name.equals("app.revanced.android.gms")){if(microG==null)throw new NameNotFoundException();info.enabled=microG;}
+          if(name.equals("app.morphe.android.gms")){if(microG==null)throw new NameNotFoundException();info.enabled=microG;}
           else if(original!=null){info.metaData=new android.os.Bundle();
-            info.metaData.values.put("app.revanced.android.gms.SPOOFED_PACKAGE_SIGNATURE",original);}
+            info.metaData.values.put("app.morphe.android.gms.SPOOFED_PACKAGE_SIGNATURE",original);}
           return info;}
         public PackageInfo getPackageInfo(String name,int flags){PackageInfo info=new PackageInfo();
           info.signatures=new Signature[]{new Signature(signature)};return info;} }''',
@@ -73,7 +73,7 @@ import io.github.jordanwoodson.extension.shared.settings.Settings;
 import java.util.*;
 
 public class GoogleSignInProbe {
-  static final String GMS="com.google.android.gms",MICROG="app.revanced.android.gms";
+  static final String GMS="com.google.android.gms",MICROG="app.morphe.android.gms";
   static final String IDENTITY=".auth.api.identity.service.signin.START",SIGN_IN=".auth.api.signin.service.START",SCREEN=".auth.GOOGLE_SIGN_IN";
   static final PackageManager packages=Context.packages;
   static void check(boolean ok,String why){if(!ok)throw new AssertionError(why);}
@@ -114,7 +114,7 @@ public class GoogleSignInProbe {
 
     AccountManager.token="token";
     check(GoogleSignIn.accessToken(null,new Account("name","com.google"),"oauth2:email").equals("token"),"token");
-    check(AccountManager.asked.name.equals("name")&&AccountManager.asked.type.equals("app.revanced"),"microG's account");
+    check(AccountManager.asked.name.equals("name")&&AccountManager.asked.type.equals("app.morphe"),"microG's account");
     for(boolean cancel:new boolean[]{true,false}){
       AccountManager.token=null;AccountManager.cancel=cancel;
       try{GoogleSignIn.accessToken(null,new Account("name","com.google"),"oauth2:email");check(false,"no token must fail");}
@@ -130,7 +130,7 @@ public class GoogleSignInProbe {
       check(GoogleSignIn.service(GMS+IDENTITY)==null,"no microG");
       android.os.Handler.advance(0);check(Toast.shown==null,"a connection alone says nothing");
       stock("microG "+microG);android.os.Handler.advance(0);
-      check(Toast.shown!=null&&Toast.shown.contains("MicroG RE"),"says what is missing");
+      check(Toast.shown!=null&&Toast.shown.contains("Morphe MicroG"),"says what is missing");
     }
     System.out.println("PASS sign-in goes to microG, everything else and every other case stays as it was");
   }

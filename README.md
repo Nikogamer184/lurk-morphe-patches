@@ -76,7 +76,7 @@ Lurk settings are in English, Spanish, French and Simplified Chinese and follow 
 | Fix channel links | Opens links to channels whose name has the same character four times in a row. Disables over-the-air JavaScript updates. |
 | Fix chat replay | Makes chat replay follow a recorded stream as it plays. Disables over-the-air JavaScript updates. |
 | Force landscape | Opens streams and videos in landscape and turns back when you leave. Disables over-the-air JavaScript updates. |
-| Google sign-in | Lets you sign in with Google in the patched app through MicroG RE, if it is installed. |
+| Google sign-in | Lets you sign in with Google in the patched app through Morphe MicroG, if it is installed. |
 | Guest chat | Opens read-only guest chat while you stay signed in. Disables over-the-air JavaScript updates. |
 | Hide Clips | Hides Clips tabs and the popular clips row on channels. Disables over-the-air JavaScript updates. |
 | Hide Home sections | Hides the featured carousel, recommended streams or categories on Home. Disables over-the-air JavaScript updates. |
@@ -211,7 +211,7 @@ Lurk settings are in English, Spanish, French and Simplified Chinese and follow 
 | Fix web page errors | Keeps in-app pages open when a third-party request fails a certificate check. The request stays blocked. |
 | Force ExoPlayer | Uses ExoPlayer for supported streams and videos in the native player. |
 | Force landscape | Opens streams and videos in landscape and restores the previous orientation when you leave. |
-| Google sign-in | Lets you sign in with Google in the patched app through MicroG RE, if it is installed. |
+| Google sign-in | Lets you sign in with Google in the patched app through Morphe MicroG, if it is installed. |
 | Guest chat | Opens read-only guest chat while you stay signed in. |
 | Hide Bits tipping | Hides Bits purchase buttons and cheering controls in chat. |
 | Hide Clips | Hides Clips tabs and shelves on Home and channel pages. |
@@ -266,7 +266,7 @@ Lurk settings are in English, Spanish, French and Simplified Chinese and follow 
 ## Help
 
 **Signing in with Google fails in Twitch or Kick:** Google ties that sign-in to the app's own signing key, and patching signs the app with yours.
-Install [MicroG RE](https://github.com/MorpheApp/MicroG-RE), which **Google sign-in** then uses, or sign in with your username, email address or handle.
+Install [Morphe MicroG](https://github.com/MorpheApp/morphe-microg), which **Google sign-in** then uses, or sign in with your username, email address or handle.
 More about signing in to [Twitch](docs/twitch.md#sign-in) and [Kick](docs/kick.md#sign-in).
 
 For ad coverage, privacy and sign-in details, see the [Twitch](docs/twitch.md), [Kick](docs/kick.md) and [Rumble](docs/rumble.md) notes.

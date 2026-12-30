@@ -20,8 +20,8 @@ import io.github.jordanwoodson.patches.shared.settings.SwitchSetting
 
 private const val KEY = "google_sign_in"
 
-/** MicroG RE, the build of microG that Morphe's own patches use. It installs beside Google Play services. */
-private const val MICROG = "app.revanced.android.gms"
+/** MicroG Morphe, the build of microG that Morphe's own patches use. It installs beside Google Play services. */
+private const val MICROG = "app.morphe.android.gms"
 
 /** Smali descriptor of the extension class. */
 internal const val GOOGLE_SIGN_IN = "Lio/github/jordanwoodson/extension/shared/GoogleSignIn;"
@@ -75,7 +75,7 @@ internal fun BytecodePatchBuilder.googleSignIn(
             SwitchSetting(
                 KEY,
                 "Google sign-in",
-                "Sign in with Google through MicroG RE when it is installed. Google Play services turns down " +
+                "Sign in with Google through Morphe MicroG when it is installed. Google Play services turns down " +
                     "patched apps.",
                 Section.INTERFACE,
             ),

@@ -150,7 +150,7 @@ install can't pick one.
 **"Something went wrong! Please try again later."** has a different cause for each way to sign in. No Lurk patch was
 found to cause it.
 
-- **Google** needs [MicroG RE](https://github.com/MorpheApp/MicroG-RE), the microG build that Morphe's YouTube patches use,
+- **Google** needs [Morphe MicroG](https://github.com/MorpheApp/morphe-microg), the microG build that Morphe's YouTube patches use,
   except on a root mount install. Kick asks Google Play services for the account, and Google ties Kick's client to the
   package name and to Kick's own signing key. Patching signs the app with your key. With microG installed, **Google
   sign-in** sends the request there, and microG asks Google with Kick's original name and certificate. On 22 December

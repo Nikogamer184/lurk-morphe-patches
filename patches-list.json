@@ -2295,7 +2295,7 @@
     },
     {
       "name": "Google sign-in",
-      "description": "Lets you sign in with Google in the patched app through MicroG RE, if it is installed.",
+      "description": "Lets you sign in with Google in the patched app through Morphe MicroG, if it is installed.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -2323,7 +2323,7 @@
     },
     {
       "name": "Google sign-in",
-      "description": "Lets you sign in with Google in the patched app through MicroG RE, if it is installed.",
+      "description": "Lets you sign in with Google in the patched app through Morphe MicroG, if it is installed.",
       "default": true,
       "category": null,
       "compatiblePackages": [

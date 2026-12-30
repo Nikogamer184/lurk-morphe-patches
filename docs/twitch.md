@@ -227,7 +227,7 @@ network’s HTTP proxy, if it has one.
 ## Sign-in
 
 Google only signs an app in with the package name and certificate its developer registered, and patching signs the app again.
-**Google sign-in** therefore asks [MicroG RE](https://github.com/MorpheApp/MicroG-RE), the microG build that Morphe’s YouTube
+**Google sign-in** therefore asks [Morphe MicroG](https://github.com/MorpheApp/morphe-microg), the microG build that Morphe’s YouTube
 patches use, when it is installed. **Continue with Google** then opens microG, where you add your Google account or pick one
 that is already there. Only this sign-in goes to microG: saved passwords and passkeys stay with Android, everything else with
 Google Play services. A root mount install keeps Twitch’s own signature and doesn’t need it.
